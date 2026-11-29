@@ -28,8 +28,35 @@
     "aspect": 1.26
   },
   {
-    "id": "hc-fmusp-3d-campus-map",
+    "id": "bipartite-culex-nodalike-structures-coverage",
     "plate": "02",
+    "featured": true,
+    "title": "Genome Coverage and 3D Structures of a Bipartite Culex Virus",
+    "summary": "Nanopore sequencing of Culex mosquitoes recovered two abundant RNA segments that pair a nodavirus-like replicase with a tetravirus-like coat protein. Read-depth profiles and AlphaFold 3 models show how both proteins fold and why two segments previously deposited as separate viruses belong to one bipartite genome.",
+    "caption": "(a) Nanopore read depth across (+) RNA 1 (mean 666x) and domain map of the 1,190 aa Protein A replicase. (b) AlphaFold 3 surface model of Protein A colored by per-residue pLDDT. (c) Close-up of the polymerase palm showing catalytic Motifs A, B, and C (GDD). (d) Read depth across (+) RNA 2 (mean 832x) and domain map of the coat protein across Shell (S), Protruding (P), and Inner (I) regions. (e) AlphaFold 3 surface model of the RNA 2 coat monomer colored by pLDDT. (f) Backbone superposition of the RNA 2 coat (teal) onto its California Culex homolog (purple; RMSD 0.71 Å).",
+    "category": "Phylogenetics & Evolution",
+    "sourceId": "culex-nodalike-ms",
+    "sourceTitle": "Bipartite Culex Noda-Like Virus Carrying a Tetravirus-Like Capsid",
+    "venue": "Manuscript in preparation",
+    "year": 2026,
+    "figureLabel": "Figure 1",
+    "doi": "",
+    "citation": "Valença IN, et al. Structural and evolutionary characterization of a bipartite Culex noda-like virus carrying a tetravirus-like capsid. Manuscript in preparation, 2026. Figure 1.",
+    "tools": [
+      "AlphaFold 3",
+      "PyMOL",
+      "Foldseek",
+      "Python / Matplotlib"
+    ],
+    "thumb": "figures/thumb/bipartite-culex-nodalike-structures-coverage.webp",
+    "full": "figures/full/bipartite-culex-nodalike-structures-coverage.png",
+    "width": 2400,
+    "height": 1600,
+    "aspect": 1.5
+  },
+  {
+    "id": "hc-fmusp-3d-campus-map",
+    "plate": "03",
     "featured": true,
     "title": "3D Architectural Map of the HC-FMUSP Hospital Complex",
     "summary": "A three-dimensional isometric view of Hospital das Clínicas in São Paulo built from OpenStreetMap footprints and rendered in Blender Cycles. It highlights the CeAC employee care clinic in orange to anchor where healthcare-worker swabs were collected.",
@@ -55,7 +82,7 @@
   },
   {
     "id": "paired-rtqpcr-mngs-concordance-matrix",
-    "plate": "03",
+    "plate": "04",
     "featured": true,
     "title": "Paired RT-qPCR and Metagenomic Concordance Matrix",
     "summary": "Side-by-side clinical concordance across Influenza A, Rhinovirus, RSV, and SARS-CoV-2 workflow controls. Paired circle sizes compare RT-qPCR cycle-threshold intervals directly against metagenomic read counts for every sequenced specimen.",
@@ -81,7 +108,7 @@
   },
   {
     "id": "sao-paulo-forest-cover-entomology-maps",
-    "plate": "04",
+    "plate": "05",
     "featured": true,
     "title": "São Paulo Forest-Cover Loss and Entomological Sampling Sites",
     "summary": "Multi-scale GIS map combining Global Forest Watch tree-cover layers with high-resolution QGIS insets of three Atlantic Forest edge sites (PEAL, PEC, and Terra Preta). A radial ring chart summarizes forest cover and tree-cover loss across São Paulo State.",
@@ -108,7 +135,7 @@
   },
   {
     "id": "pcr-vs-mngs-sensitivity-abundance",
-    "plate": "05",
+    "plate": "06",
     "featured": true,
     "title": "Targeted PCR vs. Metagenomic Detection and Read Abundance",
     "summary": "Three-panel diagnostic benchmark quantifying what nanopore metagenomics adds beyond a targeted respiratory panel. It links virus-specific detection proportions with a log-linear regression of viral read counts against RT-qPCR Ct values (R = -0.61, p = 0.0005).",
@@ -134,7 +161,7 @@
   },
   {
     "id": "wenzhou-sobemo-phylogeny-entropy",
-    "plate": "06",
+    "plate": "07",
     "featured": true,
     "title": "Wenzhou Sobemo-Like Virus 4: Phylogeny, Coverage, and Entropy",
     "summary": "Integrated genomic characterization of the first Wenzhou sobemo-like virus 4 genomes recovered from Aedes albopictus in Latin America. Combines a global map-linked maximum-likelihood tree, read-depth confidence intervals, sliding-window Shannon entropy, and ORF architecture.",
@@ -161,7 +188,7 @@
   },
   {
     "id": "temporal-rtqpcr-ct-distributions",
-    "plate": "07",
+    "plate": "08",
     "featured": true,
     "title": "Seasonal Specimen Distribution and Viral Load Profiles",
     "summary": "Weekly epidemiological curve across the 2022 respiratory season in São Paulo paired with RT-qPCR Ct distributions across RSV, rhinovirus, influenza A, and SARS-CoV-2 controls (Kruskal-Wallis p = 4.9e-17), distinguishing sequenced and unsequenced swabs.",
@@ -187,7 +214,7 @@
   },
   {
     "id": "cdv-global-phylogeny-temporal-signal",
-    "plate": "08",
+    "plate": "09",
     "featured": true,
     "title": "Global Canine Distemper Virus Phylogeny and Temporal Signal",
     "summary": "Complete-genome maximum-likelihood phylogeny of global canine distemper virus (CDV) genotypes with a zoomed Europe/South America 1 subtree and a root-to-tip molecular clock regression (R² = 0.66, n = 52) confirming strong temporal signal across spillover lineages.",
@@ -214,7 +241,7 @@
   },
   {
     "id": "respiratory-cohort-workflow",
-    "plate": "09",
+    "plate": "10",
     "featured": true,
     "title": "Clinical Cohort Selection and Metagenomic Yield Schematic",
     "summary": "Visual study flow tracing 291 symptomatic healthcare workers from SARS-CoV-2 screening and respiratory-panel testing through nanopore metagenomic sequencing, linking each branch to the exact viruses detected.",
@@ -240,7 +267,7 @@
   },
   {
     "id": "viral-taxonomic-rpm-bubble-matrix",
-    "plate": "10",
+    "plate": "11",
     "featured": false,
     "title": "Viral Taxonomic Assignments Across Sequenced Libraries",
     "summary": "Reads-per-million (RPM) bubble matrix comparing all viral taxa recovered from respiratory-panel positive versus panel-negative specimens, highlighting pathogens missed by targeted PCR such as human parainfluenza viruses, seasonal coronaviruses, and enteroviruses.",
@@ -266,7 +293,7 @@
   },
   {
     "id": "metagenomics-pipeline-architecture",
-    "plate": "11",
+    "plate": "12",
     "featured": false,
     "title": "End-to-End Bioinformatics Pipeline for Nanopore Metagenomics",
     "summary": "Structured computational architecture diagram tracing raw nanopore signal through Dorado basecalling, GRCh38 host depletion, dual read- and contig-level viral classification (Kraken 2, metaFlye, BLAST, DIAMOND, VirSorter), coverage profiling, and IQ-TREE 2 phylogenetics.",
@@ -292,7 +319,7 @@
   },
   {
     "id": "smart9n-sarscov2-benchmark",
-    "plate": "12",
+    "plate": "13",
     "featured": false,
     "title": "Multiplex PCR vs. Rapid SMART-9N Benchmark on SARS-CoV-2",
     "summary": "Three-panel sequencing benchmark across clinical SARS-CoV-2 samples comparing tiling-amplicon multiplex PCR against agnostic Rapid SMART-9N metagenomics across genome coverage depth, Ct sensitivity curves, and read N50 length.",
@@ -318,7 +345,7 @@
   },
   {
     "id": "sao-paulo-urban-parks-green-cover",
-    "plate": "13",
+    "plate": "14",
     "featured": false,
     "title": "Urban Green-Area Coverage and Mosquito Sampling Parks in São Paulo",
     "summary": "Nested geographic context map moving from South America and Brazil to São Paulo State and a district-level green-area coverage choropleth of São Paulo city, pinpointing the two urban parks sampled for Aedes albopictus.",
